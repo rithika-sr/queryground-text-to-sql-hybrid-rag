@@ -1,5 +1,7 @@
 # QueryGround: Text-to-SQL with Hybrid RAG
 
+[![CI](https://github.com/rithika-sr/queryground-text-to-sql-hybrid-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/rithika-sr/queryground-text-to-sql-hybrid-rag/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%E2%80%933.13-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+
 A text-to-SQL assistant for synthetic AI spending analytics that retrieves database
 schemas and business rules to propose grounded SQL. It supports BM25 retrieval
 and optional hybrid RAG. The internal Python package remains `opsquery`.
